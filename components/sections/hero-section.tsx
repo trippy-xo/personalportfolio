@@ -101,11 +101,12 @@ export function HeroSection() {
           <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-br from-sky-500/20 via-transparent to-transparent blur-3xl" />
           <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#121212] p-4 shadow-[0_0_60px_rgba(59,130,246,0.12)]">
             <Image
-              src="/img/portfolio-hero.png"
+              src="/img/portfolio-hero.webp"
               alt="Lawrence Belik portrait"
-              width={900}
-              height={1100}
-              priority
+              width={1086}
+              height={1448}
+              sizes="(min-width: 1376px) 515px, (min-width: 1024px) calc(45vw - 104px), (min-width: 640px) calc(100vw - 96px), calc(100vw - 80px)"
+              preload
               className="h-[560px] w-full rounded-[1.5rem] object-cover object-top sm:h-[640px]"
             />
           </div>

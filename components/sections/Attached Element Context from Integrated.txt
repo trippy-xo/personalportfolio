@@ -1,0 +1,97 @@
+Attached Element Context from Integrated Browser
+
+Element: div.group.rounded-[1.75rem].border.border-white/10.bg-[#121212].p-7.shadow-[0_0_40px_rgba(0,0,0,0.18)].transition-all.duration-300.hover:-translate-y-1.hover:border-sky-400/30
+
+URL: http://localhost:3000/
+
+HTML Path: main.min-h-screen.bg-[#0B0B0B].text-white > section#projects.px-6.py-24.sm:px-8.lg:px-12 > div.mx-auto.max-w-7xl > div.grid.gap-6.lg:grid-cols-2 > div.group.rounded-[1.75rem].border.border-white/10.bg-[#121212].p-7.shadow-[0_0_40px_rgba(0,0,0,0.18)].transition-all.duration-300.hover:-translate-y-1.hover:border-sky-400/30
+
+Outer HTML:
+```html
+<div class="group rounded-[1.75rem] border border-white/10 bg-[#121212] p-7 shadow-[0_0_40px_rgba(0,0,0,0.18)] transition-all duration-300 hover:-translate-y-1 hover:border-sky-400/30" style="opacity: 1; transform: none;"><div class="flex items-start justify-between gap-4"><div><div class="cursor-default inline-flex items-center rounded-full border border-sky-400/20 bg-sky-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.24em] text-sky-300">Live</div><h3 class="cursor-default mt-3 text-2xl font-semibold text-white">PNGeo Loc8</h3><p class="cursor-default mt-3 text-base leading-7 text-zinc-400">An interactive location-finding application for Papua New Guinea, enabling users to search places, explore locations on a map, and retrieve geographic coordinates.</p></div><div class="rounded-full border border-white/10 bg-white/5 p-2 text-zinc-300"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></div></div><div class="mt-6 flex flex-wrap gap-2"><span class="cursor-pointer rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-zinc-300 transition hover:bg-white/10 hover:text-white hover:border-sky-400/40">Next.js</span><span class="cursor-pointer rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-zinc-300 transition hover:bg-white/10 hover:text-white hover:border-sky-400/40">Leaflet</span><span class="cursor-pointer rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-zinc-300 transition hover:bg-white/10 hover:text-white hover:border-sky-400/40">OpenStreetMap</span><span class="cursor-pointer rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-zinc-300 transition hover:bg-white/10 hover:text-white hover:border-sky-400/40">Nominatim</span><span class="cursor-pointer rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-zinc-300 transition hover:bg-white/10 hover:text-white hover:border-sky-400/40">Geolocation API</span></div><div class="mt-8 flex flex-wrap gap-3"><a class="inline-flex items-center gap-2 rounded-full bg-sky-500 px-4 py-2 text-sm font-medium text-white transition hover:bg-sky-400" href="https://pngeo-loc8.vercel.app/">Live Demo<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div></div>
+```
+
+Dimensions:
+- top: 270px
+- left: 1067px
+- width: 628px
+- height: 472px
+
+CSS:
+```css
+element { opacity: 1; transform: none; }
+*, :after, :before, ::backdrop { box-sizing: border-box;
+    border: 0 solid;
+    margin: 0;
+    padding: 0; }
+.rounded-\[1\.75rem\] { border-radius: 1.75rem; }
+.border { border-style: var(--tw-border-style);
+    border-width: 1px; }
+.border-white\/10 { border-color: #ffffff1a; }
+.border-white\/10 { border-color: color-mix(in oklab, var(--color-white) 10%, transparent); }
+.bg-\[\#121212\] { background-color: #121212; }
+.p-7 { padding: calc(var(--spacing) * 7); }
+.shadow-\[0_0_40px_rgba\(0\,0\,0\,0\.18\)\] { --tw-shadow: 0 0 40px var(--tw-shadow-color, #0000002e);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); }
+.transition-all { transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration)); }
+.duration-300 { --tw-duration: .3s;
+    transition-duration: .3s; }
+
+/* Pseudo-elements */
+::selection { color: #fff;
+  background: #60a5fa59; }
+
+/* Inherited */
+.text-white { color: var(--color-white) }
+body { color: var(--foreground); font-family: var(--font-inter), Arial, Helvetica, sans-serif }
+html, :host { tab-size: 4; line-height: 1.5; font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"); font-feature-settings: var(--default-font-feature-settings, normal) }
+
+/* Resolved values */
+margin: 0px;
+padding: 28px;
+border-radius: 28px;
+border: 1.11111px solid oklab(0.762838 -0.0906095 -0.118751 / 0.264865);
+background-attachment: scroll;
+background-clip: border-box;
+background-color: rgb(18, 18, 18);
+background-image: none;
+background-origin: padding-box;
+background-position-x: 0%;
+background-position-y: 0%;
+background-repeat: repeat;
+background-size: auto;
+box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.18) 0px 0px 40px 0px;
+box-sizing: border-box;
+color: rgb(255, 255, 255);
+display: block;
+font-family: Inter, "Inter Fallback", Arial, Helvetica, sans-serif;
+font-feature-settings: normal;
+height: 472.483px;
+line-height: 24px;
+opacity: 1;
+tab-size: 4;
+transform: none;
+transition-duration: 0.3s;
+transition-property: all;
+transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+unicode-bidi: isolate /*UA*/;
+width: 628.003px;
+
+/* CSS variables */
+--tw-ring-offset-shadow: 0 0 #0000;
+--tw-ring-shadow: 0 0 #0000;
+--default-transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+--tw-inset-ring-shadow: 0 0 #0000;
+--spacing: .25rem;
+--tw-inset-shadow: 0 0 #0000;
+--color-white: #fff;
+--tw-border-style: solid;
+--tw-shadow: 0 0 40px #0000002e;
+--default-font-family: "Inter", "Inter Fallback";
+--font-inter: "Inter", "Inter Fallback";
+--default-transition-duration: .15s;
+--foreground: #fff;
+--tw-duration: .3s;
+```
