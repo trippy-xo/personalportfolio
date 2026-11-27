@@ -41,3 +41,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Internal development and QA reports
+PRE-LAUNCH-AUDIT-REPORT.md
+SPRINT-5-FINAL-QA-REPORT.md
